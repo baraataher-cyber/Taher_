@@ -874,6 +874,38 @@
    "category": "calligraphy",
    "w": 1024,
    "h": 768
+  },
+  {
+   "file": "exhibition-artist-gallery.jpg",
+   "title": "حضور ومشاركة في معرض فني",
+   "description": "الأستاذ طاهر فاروق أمام مجموعة من اللوحات التشكيلية المشاركة في المعرض الفني.",
+   "category": "exhibition",
+   "w": 412,
+   "h": 412
+  },
+  {
+   "file": "award-exhibition-cert.jpg",
+   "title": "تسلّم شهادة تقدير في معرض فني",
+   "description": "تكريم الأستاذ طاهر فاروق بشهادة شكر وتقدير خلال مشاركته في المعرض الفني.",
+   "category": "award",
+   "w": 1024,
+   "h": 682
+  },
+  {
+   "file": "award-plaque-4.jpg",
+   "title": "تسلّم درع تكريم تربوي",
+   "description": "درع شكر وتقدير لجهود الأستاذ طاهر فاروق في الأنشطة والتربية الفنية.",
+   "category": "award",
+   "w": 412,
+   "h": 412
+  },
+  {
+   "file": "award-cert-2.jpg",
+   "title": "تكريم وشهادة تقدير",
+   "description": "تسلّم شهادة تقدير في فعالية تربوية وتعليمية.",
+   "category": "award",
+   "w": 366,
+   "h": 412
   }
  ]
 }
