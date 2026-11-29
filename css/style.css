@@ -48,6 +48,7 @@ footer{background:var(--g2);color:#cfdad2;text-align:center;padding:18px;font-si
 .sc:hover{transform:translateY(-3px)}
 .sc.fb:hover{color:#1877F2;filter:drop-shadow(0 0 8px #1877F2aa)}
 .sc.ig:hover{color:#E4405F;filter:drop-shadow(0 0 8px #E4405Faa)}
+.sc.snap:hover{color:#FFFC00;filter:drop-shadow(0 0 8px #FFFC00aa)}
 dialog{border:0;padding:0;width:100%;height:100%;max-width:100vw;max-height:100vh;background:#08140ffa;color:#fff}
 dialog[open]{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
 #lbi{max-width:92vw;max-height:76vh;object-fit:contain}.cap{text-align:center;padding:0 20px;max-width:640px}.cap h3{color:var(--gl)}.cap p{margin:0;font-size:.95rem}
