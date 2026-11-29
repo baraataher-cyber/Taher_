@@ -42,6 +42,12 @@ nav a{color:#fff;text-decoration:none;font-size:.92rem;margin-inline-start:18px}
 .ct{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
 .ct li{border:1px solid #a8832f88;padding:16px 18px;background:#0c2c2099}.ct span{display:block;color:var(--gl);font-size:.85rem}.ct a{color:#fff}
 footer{background:var(--g2);color:#cfdad2;text-align:center;padding:18px;font-size:.85rem}
+.foot{display:flex;flex-direction:column;align-items:center;gap:10px}
+.social{display:flex;gap:16px}
+.sc{color:#cfdad2;transition:color .3s,filter .3s,transform .25s;display:inline-flex}
+.sc:hover{transform:translateY(-3px)}
+.sc.fb:hover{color:#1877F2;filter:drop-shadow(0 0 8px #1877F2aa)}
+.sc.ig:hover{color:#E4405F;filter:drop-shadow(0 0 8px #E4405Faa)}
 dialog{border:0;padding:0;width:100%;height:100%;max-width:100vw;max-height:100vh;background:#08140ffa;color:#fff}
 dialog[open]{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
 #lbi{max-width:92vw;max-height:76vh;object-fit:contain}.cap{text-align:center;padding:0 20px;max-width:640px}.cap h3{color:var(--gl)}.cap p{margin:0;font-size:.95rem}
