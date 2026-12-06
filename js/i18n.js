@@ -24,6 +24,8 @@ const EN={
 "رئيس قسم التربية الفنية والأنشطة":"Head of the Art Education and Activities Department",
 "قيادة تربوية تجمع بين الإشراف على التربية الفنية وتنظيم المعارض والأنشطة، وممارسة الخط العربي والفن التشكيلي منذ أكثر من عشرين عامًا.":"Educational leadership that combines supervising art education with organising exhibitions and activities, alongside more than twenty years of practising Arabic calligraphy and visual art.",
 "تحميل السيرة الذاتية":"Download CV",
+"اختر اللغة":"Choose the language",
+"العربية — PDF":"Arabic — PDF",
 "استعرض الأعمال":"View the work",
 "تواصل معي":"Get in touch",
 /* about */
@@ -103,6 +105,7 @@ const ATTRS={
     "تصفية الأعمال":"Filter the work",
     "عرض الصورة":"Image viewer",
     "إغلاق":"Close",
+    "تحميل السيرة الذاتية":"Download CV",
     "السابق":"Previous",
     "التالي":"Next"
   },

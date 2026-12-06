@@ -19,6 +19,10 @@ const paint=()=>show(cur==='all'?items:items.filter(x=>x.category===cur),$('#gri
 const paintCal=()=>show(items.filter(x=>x.category==='calligraphy').slice(0,4),$('#calfeat'));
 f.onclick=e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.c;paintFilters();paint()};
 paintFilters();paint();paintCal();
+const cv=$('#cv');
+document.querySelectorAll('a[data-cv]').forEach(a=>a.addEventListener('click',e=>{if(!cv)return;e.preventDefault();cv.showModal()}));
+if(cv){$('#cvx').onclick=()=>cv.close();cv.onclick=e=>{if(e.target===cv)cv.close()};
+cv.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>cv.close()));}
 $('#lbx').onclick=()=>lb.close();$('#lbp').onclick=()=>open(i-1);$('#lbn').onclick=()=>open(i+1);
 lb.onclick=e=>{if(e.target===lb)lb.close()};
 document.addEventListener('keydown',e=>{if(!lb.open)return;const rtl=document.documentElement.dir!=='ltr';

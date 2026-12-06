@@ -109,3 +109,10 @@ dialog[open]{animation:fade .25s ease}#lbi.z{animation:zoom .3s ease}
 @media(max-width:560px){
 [dir="ltr"] .tl{padding-right:0;padding-left:18px}
 [dir="ltr"] .tl li::before{right:auto;left:-27px}}
+
+/* ---- CV language chooser (opens from the CV links) ---- */
+.cvbox{display:flex;flex-direction:column;gap:14px;width:100%;max-width:420px;padding:0 24px;text-align:center}
+.cvbox h3{color:var(--gl);font-size:1.25rem}
+.cvbox p{margin:0;color:#cfdad2;font-size:.95rem}
+.cvbox .btn{margin:0}
+@media(max-width:560px){.cvbox{padding:0 16px}}
