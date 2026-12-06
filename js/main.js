@@ -1,20 +1,27 @@
 (async()=>{document.documentElement.classList.add('js');
 const $=s=>document.querySelector(s),nav=$('#nav'),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const L=()=>document.documentElement.lang==='en'?'en':'ar',T=(o,f)=>(L()==='en'&&o[f+'_en'])?o[f+'_en']:(o[f]||'');
 const tg=$('#tg'),setNav=o=>{nav.classList.toggle('open',o);tg.setAttribute('aria-expanded',o);tg.textContent=o?'✕':'☰'};
 tg.onclick=()=>setNav(!nav.classList.contains('open'));nav.onclick=e=>e.target.tagName==='A'&&setNav(false);
 const bar=$('.bar');addEventListener('scroll',()=>bar.classList.toggle('s',scrollY>10),{passive:true});
 const rv=[...document.querySelectorAll('.sh,.sub,.stats div,.tl li,.cards article,.ach ul,.ct li,.filters')];
 const io='IntersectionObserver'in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12}):null;
 rv.forEach((el,k)=>{el.classList.add('rv');el.style.setProperty('--d',(k%4)*.08+'s');io?io.observe(el):el.classList.add('in')});
-let D;try{D=await(await fetch('data/gallery.json')).json()}catch(e){$('#grid').innerHTML='<p class="err">تعذّر تحميل المعرض. افتح الموقع من الاستضافة أو عبر خادم محلي.</p>';return}
-const items=D.items,lb=$('#lb');let list=items,i=0;
-const card=(it,n)=>`<button class="card" data-n="${n}" style="--i:${Math.min(n,8)}"><img src="${D.folder+esc(it.file)}" ${it.w?`width="${it.w}" height="${it.h}"`:''} alt="${esc(it.title)}" loading="lazy" decoding="async"><div><b>${esc(it.title)}</b><small>${esc(it.description||'')}</small></div></button>`;
+let D;try{D=await(await fetch('data/gallery.json')).json()}catch(e){$('#grid').innerHTML='<p class="err">'+esc(L()==='en'?'The gallery could not load. Open the site from its host or through a local server.':'تعذّر تحميل المعرض. افتح الموقع من الاستضافة أو عبر خادم محلي.')+'</p>';return}
+const items=D.items,lb=$('#lb');let list=items,i=0,cur='all';
+const card=(it,n)=>`<button class="card" data-n="${n}" style="--i:${Math.min(n,8)}"><img src="${D.folder+esc(it.file)}" ${it.w?`width="${it.w}" height="${it.h}"`:''} alt="${esc(T(it,'title'))}" loading="lazy" decoding="async"><div><b>${esc(T(it,'title'))}</b><small>${esc(T(it,'description'))}</small></div></button>`;
 const show=(l,t)=>{t.innerHTML=l.map(card).join('');t.onclick=e=>{const b=e.target.closest('.card');if(b){list=l;open(+b.dataset.n)}}};
-const open=n=>{i=(n+list.length)%list.length;const it=list[i];const im=$('#lbi');im.classList.remove('z');void im.offsetWidth;im.classList.add('z');im.src=D.folder+it.file;$('#lbi').alt=it.title;$('#lbt').textContent=it.title;$('#lbd').textContent=it.description||'';if(!lb.open)lb.showModal()};
-const f=$('#filters');f.innerHTML=[{id:'all',label:'الكل'},...D.categories].map(c=>`<button data-c="${c.id}" aria-pressed="${c.id==='all'}">${esc(c.label)}</button>`).join('');
-f.onclick=e=>{const b=e.target.closest('button');if(!b)return;f.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));show(b.dataset.c==='all'?items:items.filter(x=>x.category===b.dataset.c),$('#grid'))};
-show(items,$('#grid'));show(items.filter(x=>x.category==='calligraphy').slice(0,4),$('#calfeat'));
+const open=n=>{i=(n+list.length)%list.length;const it=list[i];const im=$('#lbi');im.classList.remove('z');void im.offsetWidth;im.classList.add('z');im.src=D.folder+it.file;im.alt=T(it,'title');$('#lbt').textContent=T(it,'title');$('#lbd').textContent=T(it,'description');if(!lb.open)lb.showModal()};
+const f=$('#filters');
+const paintFilters=()=>{const cats=[{id:'all',label:L()==='en'?'All':'الكل'},...D.categories.map(c=>({id:c.id,label:T(c,'label')}))];
+f.innerHTML=cats.map(c=>`<button data-c="${c.id}" aria-pressed="${c.id===cur}">${esc(c.label)}</button>`).join('')};
+const paint=()=>show(cur==='all'?items:items.filter(x=>x.category===cur),$('#grid'));
+const paintCal=()=>show(items.filter(x=>x.category==='calligraphy').slice(0,4),$('#calfeat'));
+f.onclick=e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.c;paintFilters();paint()};
+paintFilters();paint();paintCal();
 $('#lbx').onclick=()=>lb.close();$('#lbp').onclick=()=>open(i-1);$('#lbn').onclick=()=>open(i+1);
 lb.onclick=e=>{if(e.target===lb)lb.close()};
-document.addEventListener('keydown',e=>{if(!lb.open)return;if(e.key==='ArrowLeft')open(i+1);if(e.key==='ArrowRight')open(i-1)});
+document.addEventListener('keydown',e=>{if(!lb.open)return;const rtl=document.documentElement.dir!=='ltr';
+if(e.key==='ArrowLeft')open(rtl?i+1:i-1);if(e.key==='ArrowRight')open(rtl?i-1:i+1)});
+addEventListener('langchange',()=>{paintFilters();paint();paintCal();if(lb.open)open(i)});
 })();

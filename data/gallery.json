@@ -3,27 +3,33 @@
  "categories": [
   {
    "id": "calligraphy",
-   "label": "الخط العربي"
+   "label": "الخط العربي",
+   "label_en": "Arabic Calligraphy"
   },
   {
    "id": "painting",
-   "label": "اللوحات الفنية"
+   "label": "اللوحات الفنية",
+   "label_en": "Paintings"
   },
   {
    "id": "mural",
-   "label": "الجداريات"
+   "label": "الجداريات",
+   "label_en": "Murals"
   },
   {
    "id": "exhibition",
-   "label": "المعارض المدرسية"
+   "label": "المعارض المدرسية",
+   "label_en": "School Exhibitions"
   },
   {
    "id": "award",
-   "label": "التكريمات"
+   "label": "التكريمات",
+   "label_en": "Awards and Honours"
   },
   {
    "id": "cert",
-   "label": "الدورات والشهادات"
+   "label": "الدورات والشهادات",
+   "label_en": "Courses and Certificates"
   }
  ],
  "items": [
@@ -33,7 +39,9 @@
    "description": "تكوين خطي بحروف ذهبية على أرضية بنية مزخرفة بزخارف نباتية.",
    "category": "calligraphy",
    "w": 960,
-   "h": 1280
+   "h": 1280,
+   "title_en": "Calligraphy in gold letters",
+   "description_en": "A calligraphic composition in gold letters on a brown ground decorated with plant motifs."
   },
   {
    "file": "calligraphy-gold-detail.jpg",
@@ -41,7 +49,9 @@
    "description": "لقطة قريبة تُظهر ملمس الحروف الذهبية والزخرفة الخلفية.",
    "category": "calligraphy",
    "w": 1280,
-   "h": 960
+   "h": 960,
+   "title_en": "Detail of the calligraphy panel",
+   "description_en": "A close-up showing the texture of the gold letters and the decorated background."
   },
   {
    "file": "calligraphy-basmala.jpg",
@@ -49,7 +59,9 @@
    "description": "لوحة خطية بتدرجات الأحمر والأصفر داخل إطار مذهّب.",
    "category": "calligraphy",
    "w": 960,
-   "h": 1280
+   "h": 1280,
+   "title_en": "The Basmala",
+   "description_en": "A calligraphic panel in red and yellow tones inside a gilded frame."
   },
   {
    "file": "calligraphy-circle.jpg",
@@ -57,7 +69,9 @@
    "description": "نص خطي متراكب في تكوين دائري بدرجات البرتقالي.",
    "category": "calligraphy",
    "w": 1280,
-   "h": 960
+   "h": 960,
+   "title_en": "Circular calligraphic composition",
+   "description_en": "Layered calligraphic text in a circular composition in shades of orange."
   },
   {
    "file": "calligraphy-writing.jpg",
@@ -65,7 +79,9 @@
    "description": "يكتب لوحات خطية على ألواح بيضاء.",
    "category": "calligraphy",
    "w": 1024,
-   "h": 768
+   "h": 768,
+   "title_en": "Writing calligraphy panels",
+   "description_en": "Writing calligraphy panels on white boards."
   },
   {
    "file": "horse-bw.jpg",
@@ -73,7 +89,9 @@
    "description": "لوحة بتدرجات الرمادي تُظهر تفاصيل الشعر والرسن.",
    "category": "painting",
    "w": 960,
-   "h": 1280
+   "h": 1280,
+   "title_en": "Horse's head in black and white",
+   "description_en": "A panel in shades of grey showing the detail of the mane and the halter."
   },
   {
    "file": "horse-framed.jpg",
@@ -81,7 +99,9 @@
    "description": "لوحة لرأس حصان داخل إطار خشبي.",
    "category": "painting",
    "w": 1264,
-   "h": 1280
+   "h": 1280,
+   "title_en": "Horse against a dark background",
+   "description_en": "A painting of a horse's head in a wooden frame."
   },
   {
    "file": "horse-sepia.jpg",
@@ -89,7 +109,9 @@
    "description": "عمل بتدرجات البني الدافئة.",
    "category": "painting",
    "w": 1080,
-   "h": 1074
+   "h": 1074,
+   "title_en": "Horse in brown tones",
+   "description_en": "A work in warm brown tones."
   },
   {
    "file": "airbrush-mickey-minnie.jpg",
@@ -97,7 +119,9 @@
    "description": "تنفيذ مجسمات ولوحات شخصيات كرتونية بألوان الإيربراش.",
    "category": "painting",
    "w": 576,
-   "h": 1024
+   "h": 1024,
+   "title_en": "Airbrush work — cartoon characters",
+   "description_en": "Cartoon characters painted as panels and cut-out figures in airbrush colour."
   },
   {
    "file": "camel-framed.jpg",
@@ -105,7 +129,9 @@
    "description": "لوحة لجمل بسرج ملوّن بزخارف تراثية داخل إطار خشبي.",
    "category": "painting",
    "w": 1257,
-   "h": 1280
+   "h": 1280,
+   "title_en": "Camel with a traditional saddle",
+   "description_en": "A painting of a camel with a decorated traditional saddle, in a wooden frame."
   },
   {
    "file": "camels.jpg",
@@ -113,7 +139,9 @@
    "description": "لوحة بملمس كثيف تُظهر جملين في أجواء صحراوية.",
    "category": "painting",
    "w": 1080,
-   "h": 1080
+   "h": 1080,
+   "title_en": "Desert caravan",
+   "description_en": "A heavily textured painting of two camels in a desert setting."
   },
   {
    "file": "mural-islamic-1.jpg",
@@ -121,7 +149,9 @@
    "description": "جدارية مدرسية بمآذن وقباب وكتل لونية متداخلة.",
    "category": "mural",
    "w": 720,
-   "h": 1280
+   "h": 1280,
+   "title_en": "Mural with an Islamic architectural theme",
+   "description_en": "A school mural with minarets, domes and interlocking blocks of colour."
   },
   {
    "file": "mural-islamic-2.jpg",
@@ -129,7 +159,9 @@
    "description": "مئذنة وقبة خضراء في تكوين هندسي لوني.",
    "category": "mural",
    "w": 720,
-   "h": 1280
+   "h": 1280,
+   "title_en": "Detail of the mural",
+   "description_en": "A minaret and a green dome in a geometric composition of colour."
   },
   {
    "file": "mural-heritage-1.jpg",
@@ -137,7 +169,9 @@
    "description": "جدارية ملونة بمشهد جمل وعمارة تراثية وزخارف هندسية.",
    "category": "mural",
    "w": 1280,
-   "h": 960
+   "h": 960,
+   "title_en": "Heritage and desert mural",
+   "description_en": "A colourful mural with a camel, traditional architecture and geometric ornament."
   },
   {
    "file": "mural-heritage-2.jpg",
@@ -145,7 +179,9 @@
    "description": "تفصيل يُظهر مبانيَ طينية ومسجدًا مع زخارف ملونة.",
    "category": "mural",
    "w": 1280,
-   "h": 960
+   "h": 960,
+   "title_en": "Traditional architecture with geometric ornament",
+   "description_en": "A detail showing mud-brick buildings and a mosque with colourful ornament."
   },
   {
    "file": "mural-geometric.jpg",
@@ -153,7 +189,9 @@
    "description": "تفصيل من جدارية بتكوينات هندسية ونباتية.",
    "category": "mural",
    "w": 1280,
-   "h": 960
+   "h": 960,
+   "title_en": "Colourful geometric ornament",
+   "description_en": "A detail from a mural with geometric and plant forms."
   },
   {
    "file": "exhibition-darzikr.jpg",
@@ -161,7 +199,9 @@
    "description": "أعمال الطلاب في معرض التربية الفنية بمدارس دار الذكر.",
    "category": "exhibition",
    "w": 1280,
-   "h": 853
+   "h": 853,
+   "title_en": "Art education exhibition — Dar Al-Thikr (1441–1442 AH)",
+   "description_en": "Students' work at the art education exhibition at Dar Al-Thikr Schools."
   },
   {
    "file": "exhibition-works.jpg",
@@ -169,7 +209,9 @@
    "description": "في معرض يضم أعمال الطلاب بخامات وتقنيات متنوعة.",
    "category": "exhibition",
    "w": 1280,
-   "h": 853
+   "h": 853,
+   "title_en": "In front of the students' work",
+   "description_en": "At an exhibition of students' work in a range of materials and techniques."
   },
   {
    "file": "award-certificate.jpg",
@@ -177,7 +219,9 @@
    "description": "تكريم في فعالية تربوية بجدة.",
    "category": "award",
    "w": 1280,
-   "h": 853
+   "h": 853,
+   "title_en": "Receiving a certificate of appreciation",
+   "description_en": "Honoured at an educational event in Jeddah."
   },
   {
    "file": "award-plaque.jpg",
@@ -185,7 +229,9 @@
    "description": "درع تقدير على جهوده في التربية الفنية.",
    "category": "award",
    "w": 1280,
-   "h": 853
+   "h": 853,
+   "title_en": "Receiving an award shield",
+   "description_en": "A shield of appreciation for his work in art education."
   },
   {
    "file": "award-plaque-2.jpg",
@@ -193,7 +239,9 @@
    "description": "تسلّم درعًا خلال فعالية تعليمية في جدة.",
    "category": "award",
    "w": 1280,
-   "h": 1280
+   "h": 1280,
+   "title_en": "Honoured at an educational event",
+   "description_en": "Receiving a shield during an educational event in Jeddah."
   },
   {
    "file": "cert-tech.jpg",
@@ -201,7 +249,9 @@
    "description": "شهادة إتمام مساق — أكاديمية الملكة رانيا لتدريب المعلمين عبر منصة إدراك.",
    "category": "cert",
    "w": 1161,
-   "h": 599
+   "h": 599,
+   "title_en": "Principles of technology and professional communication",
+   "description_en": "Course completion certificate — Queen Rania Academy for Teacher Training, through the Edraak platform."
   },
   {
    "file": "cert-waragami.jpg",
@@ -209,7 +259,9 @@
    "description": "شهادة إتمام مساق — Waragami عبر منصة إدراك.",
    "category": "cert",
    "w": 1175,
-   "h": 609
+   "h": 609,
+   "title_en": "The art of folding and creasing paper",
+   "description_en": "Course completion certificate — Waragami, through the Edraak platform."
   },
   {
    "file": "cert-steam.jpg",
@@ -217,7 +269,9 @@
    "description": "شهادة إتمام مساق — الجامعة الأمريكية بالقاهرة عبر منصة إدراك.",
    "category": "cert",
    "w": 1157,
-   "h": 623
+   "h": 623,
+   "title_en": "Bringing education into life: STEAM",
+   "description_en": "Course completion certificate — the American University in Cairo, through the Edraak platform."
   },
   {
    "file": "award-plaque-3.jpg",
@@ -225,7 +279,9 @@
    "description": "خلال فعالية تعليمية في جدة. تصوير: Maher Alwafi.",
    "category": "award",
    "w": 1024,
-   "h": 683
+   "h": 683,
+   "title_en": "Receiving a shield of thanks and appreciation",
+   "description_en": "During an educational event in Jeddah. Photograph: Maher Alwafi."
   },
   {
    "file": "cert-doc-01.jpg",
@@ -233,7 +289,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 2380,
-   "h": 1913
+   "h": 1913,
+   "title_en": "Certificate and appreciation (1)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-02.jpg",
@@ -241,7 +299,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 3000,
-   "h": 2185
+   "h": 2185,
+   "title_en": "Certificate and appreciation (2)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-03.jpg",
@@ -249,7 +309,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 2680,
-   "h": 1925
+   "h": 1925,
+   "title_en": "Certificate and appreciation (3)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-04.jpg",
@@ -257,7 +319,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 3124,
-   "h": 2397
+   "h": 2397,
+   "title_en": "Certificate and appreciation (4)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-05.jpg",
@@ -265,7 +329,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 2348,
-   "h": 2805
+   "h": 2805,
+   "title_en": "Certificate and appreciation (5)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-06.jpg",
@@ -273,7 +339,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 2928,
-   "h": 2221
+   "h": 2221,
+   "title_en": "Certificate and appreciation (6)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-07.jpg",
@@ -281,7 +349,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 2872,
-   "h": 2121
+   "h": 2121,
+   "title_en": "Certificate and appreciation (7)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-08.jpg",
@@ -289,7 +359,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 2840,
-   "h": 2105
+   "h": 2105,
+   "title_en": "Certificate and appreciation (8)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-09.jpg",
@@ -297,7 +369,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 2036,
-   "h": 2949
+   "h": 2949,
+   "title_en": "Certificate and appreciation (9)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-10.jpg",
@@ -305,7 +379,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 2276,
-   "h": 2997
+   "h": 2997,
+   "title_en": "Certificate and appreciation (10)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-11.jpg",
@@ -313,7 +389,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 2876,
-   "h": 2153
+   "h": 2153,
+   "title_en": "Certificate and appreciation (11)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-12.jpg",
@@ -321,7 +399,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 2852,
-   "h": 2097
+   "h": 2097,
+   "title_en": "Certificate and appreciation (12)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-13.jpg",
@@ -329,7 +409,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 2124,
-   "h": 3013
+   "h": 3013,
+   "title_en": "Certificate and appreciation (13)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-14.jpg",
@@ -337,7 +419,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 2836,
-   "h": 2157
+   "h": 2157,
+   "title_en": "Certificate and appreciation (14)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-15.jpg",
@@ -345,7 +429,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 1972,
-   "h": 2837
+   "h": 2837,
+   "title_en": "Certificate and appreciation (15)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-16.jpg",
@@ -353,7 +439,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 2912,
-   "h": 2257
+   "h": 2257,
+   "title_en": "Certificate and appreciation (16)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-17.jpg",
@@ -361,7 +449,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 2972,
-   "h": 2137
+   "h": 2137,
+   "title_en": "Certificate and appreciation (17)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-18.jpg",
@@ -369,7 +459,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 2848,
-   "h": 2105
+   "h": 2105,
+   "title_en": "Certificate and appreciation (18)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-19.jpg",
@@ -377,7 +469,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 2964,
-   "h": 2069
+   "h": 2069,
+   "title_en": "Certificate and appreciation (19)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-20.jpg",
@@ -385,7 +479,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 2944,
-   "h": 2209
+   "h": 2209,
+   "title_en": "Certificate and appreciation (20)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-21.jpg",
@@ -393,7 +489,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 2204,
-   "h": 3021
+   "h": 3021,
+   "title_en": "Certificate and appreciation (21)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-22.jpg",
@@ -401,7 +499,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 2720,
-   "h": 2113
+   "h": 2113,
+   "title_en": "Certificate and appreciation (22)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-23.jpg",
@@ -409,7 +509,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 2256,
-   "h": 3477
+   "h": 3477,
+   "title_en": "Certificate and appreciation (23)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-24.jpg",
@@ -417,7 +519,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 2968,
-   "h": 2085
+   "h": 2085,
+   "title_en": "Certificate and appreciation (24)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-25.jpg",
@@ -425,7 +529,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 3284,
-   "h": 1881
+   "h": 1881,
+   "title_en": "Certificate and appreciation (25)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-26.jpg",
@@ -433,7 +539,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 1932,
-   "h": 2913
+   "h": 2913,
+   "title_en": "Certificate and appreciation (26)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-27.jpg",
@@ -441,7 +549,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 2064,
-   "h": 3065
+   "h": 3065,
+   "title_en": "Certificate and appreciation (27)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-28.jpg",
@@ -449,7 +559,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 2248,
-   "h": 3177
+   "h": 3177,
+   "title_en": "Certificate and appreciation (28)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-29.jpg",
@@ -457,7 +569,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 3084,
-   "h": 2213
+   "h": 2213,
+   "title_en": "Certificate and appreciation (29)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-30.jpg",
@@ -465,7 +579,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 2988,
-   "h": 2257
+   "h": 2257,
+   "title_en": "Certificate and appreciation (30)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-31.jpg",
@@ -473,7 +589,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 2252,
-   "h": 3149
+   "h": 3149,
+   "title_en": "Certificate and appreciation (31)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-32.jpg",
@@ -481,7 +599,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 2476,
-   "h": 3185
+   "h": 3185,
+   "title_en": "Certificate and appreciation (32)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-33.jpg",
@@ -489,7 +609,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 3000,
-   "h": 2301
+   "h": 2301,
+   "title_en": "Certificate and appreciation (33)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "cert-doc-34.jpg",
@@ -497,7 +619,9 @@
    "description": "شهادة تقدير ومشاركة في الفعاليات والدورات التربوية والفنية.",
    "category": "cert",
    "w": 2404,
-   "h": 2593
+   "h": 2593,
+   "title_en": "Certificate and appreciation (34)",
+   "description_en": "A certificate of appreciation and participation in educational and artistic events and courses."
   },
   {
    "file": "painting-antismoking-half.jpg",
@@ -505,7 +629,9 @@
    "description": "لوحة فنية توعوية بمدارس المكتشف العالمية (MIS) تجسّد أثر التدخين.",
    "category": "painting",
    "w": 768,
-   "h": 1024
+   "h": 1024,
+   "title_en": "Awareness panel: the harm of smoking",
+   "description_en": "An awareness artwork at Al-Moktashef International Schools (MIS) showing the effect of smoking."
   },
   {
    "file": "painting-antismoking-clock.jpg",
@@ -513,7 +639,9 @@
    "description": "لوحة دائرية بألوان الإيربراش توضّح أثر التدخين على الرئتين مع الزمن.",
    "category": "painting",
    "w": 1024,
-   "h": 1024
+   "h": 1024,
+   "title_en": "Awareness work: the clock of the lungs",
+   "description_en": "A circular airbrush panel showing the effect of smoking on the lungs over time."
   },
   {
    "file": "mural-mis-wall.jpg",
@@ -521,7 +649,9 @@
    "description": "جداريات فنية بأسلوب البوب آرت (أينشتاين والموناليزا) على أسوار مدارس المكتشف العالمية بجدة.",
    "category": "mural",
    "w": 1024,
-   "h": 1024
+   "h": 1024,
+   "title_en": "Murals on the walls of Al-Moktashef International Schools",
+   "description_en": "Pop-art murals (Einstein and the Mona Lisa) on the walls of Al-Moktashef International Schools in Jeddah."
   },
   {
    "file": "painting-antismoking-puppet.jpg",
@@ -529,7 +659,9 @@
    "description": "عمل فني توعوي (Anti Smoking Awareness) بمدارس المكتشف العالمية.",
    "category": "painting",
    "w": 705,
-   "h": 1024
+   "h": 1024,
+   "title_en": "Awareness panel: anti-smoking",
+   "description_en": "An anti-smoking awareness artwork at Al-Moktashef International Schools."
   },
   {
    "file": "incoming-01.jpg",
@@ -537,7 +669,9 @@
    "description": "الأستاذ طاهر فاروق أمام جدارية تمزج لوحة فيرمير الشهيرة «الفتاة ذات القرط اللؤلؤي» مع خطوط وألوان موندريان الهندسية على أسوار مدارس المكتشف العالمية.",
    "category": "mural",
    "w": 1200,
-   "h": 1600
+   "h": 1600,
+   "title_en": "'Girl with a Pearl Earring' mural in Mondrian style",
+   "description_en": "Mr Taher Farouk in front of a mural that blends Vermeer's famous 'Girl with a Pearl Earring' with Mondrian's geometric lines and colours, on the walls of Al-Moktashef International Schools."
   },
   {
    "file": "incoming-02.jpg",
@@ -545,7 +679,9 @@
    "description": "لقطة شاملة لجداريات السور الخارجي التي تضم سلفادور دالي، فريدا كاهلو، الحسن بن الهيثم، بورتريه عربي، نيكولا تيسلا، الفتاة ذات القرط اللؤلؤي، وبيتهوفن.",
    "category": "mural",
    "w": 1600,
-   "h": 1200
+   "h": 1200,
+   "title_en": "Panorama of the school wall murals",
+   "description_en": "A wide view of the outer wall murals, which include Salvador Dalí, Frida Kahlo, Al-Hasan Ibn al-Haytham, an Arab portrait, Nikola Tesla, the Girl with a Pearl Earring and Beethoven."
   },
   {
    "file": "incoming-03.jpg",
@@ -553,7 +689,9 @@
    "description": "بورتريه جداري للموسيقار العالمي لودفيج فان بيتهوفن منفّذ بأسلوب البوب آرت وتدرجات الأزرق والأصفر والوردي.",
    "category": "mural",
    "w": 1599,
-   "h": 1280
+   "h": 1280,
+   "title_en": "Mural of Ludwig van Beethoven",
+   "description_en": "A wall portrait of the composer Ludwig van Beethoven in pop-art style with shades of blue, yellow and pink."
   },
   {
    "file": "incoming-04.jpg",
@@ -561,7 +699,9 @@
    "description": "إعادة صياغة جدارية للوحة فيرمير الكلاسيكية بروح التكوينات الهندسية التجريدية لبيت موندريان.",
    "category": "mural",
    "w": 1599,
-   "h": 1280
+   "h": 1280,
+   "title_en": "Mural of 'Girl with a Pearl Earring'",
+   "description_en": "A mural reworking of Vermeer's classic painting in the spirit of Piet Mondrian's abstract geometric compositions."
   },
   {
    "file": "incoming-05.jpg",
@@ -569,7 +709,9 @@
    "description": "بورتريه جداري للمخترع والعالم نيكولا تيسلا بأسلوب البوب آرت الهندسي والألوان المتداخلة.",
    "category": "mural",
    "w": 1599,
-   "h": 1280
+   "h": 1280,
+   "title_en": "Mural of Nikola Tesla",
+   "description_en": "A wall portrait of the inventor and scientist Nikola Tesla in geometric pop-art style with interlocking colour."
   },
   {
    "file": "incoming-06.jpg",
@@ -577,7 +719,9 @@
    "description": "جدارية فنية للعالم العربي الحسن بن الهيثم بأسلوب هندسي معاصر يجمع بين التراث والحداثة.",
    "category": "mural",
    "w": 1599,
-   "h": 1280
+   "h": 1280,
+   "title_en": "Mural of Al-Hasan Ibn al-Haytham",
+   "description_en": "A mural of the Arab scientist Al-Hasan Ibn al-Haytham in a contemporary geometric style that joins heritage with modernity."
   },
   {
    "file": "incoming-07.jpg",
@@ -585,7 +729,9 @@
    "description": "بورتريه جداري لفتاة عربية محاطة بخلفية متداخلة من الحروف العربية والخطوط.",
    "category": "mural",
    "w": 1599,
-   "h": 1280
+   "h": 1280,
+   "title_en": "Arab portrait mural with lettering",
+   "description_en": "A wall portrait of an Arab girl surrounded by a background of interlocking Arabic letters and lines."
   },
   {
    "file": "incoming-08.jpg",
@@ -593,7 +739,9 @@
    "description": "بورتريه جداري للفنان السريالي سلفادور دالي بشاربه المميز بأسلوب البوب آرت على أسوار المدرسة.",
    "category": "mural",
    "w": 1600,
-   "h": 1280
+   "h": 1280,
+   "title_en": "Mural of Salvador Dalí",
+   "description_en": "A wall portrait of the Surrealist artist Salvador Dalí with his distinctive moustache, in pop-art style on the school walls."
   },
   {
    "file": "incoming-09.jpg",
@@ -601,7 +749,9 @@
    "description": "بورتريه جداري للفنانة المكسيكية فريدا كاهلو منفّذ بكتل لونية هندسية نابضة بالحياة.",
    "category": "mural",
    "w": 1599,
-   "h": 1280
+   "h": 1280,
+   "title_en": "Mural of Frida Kahlo",
+   "description_en": "A wall portrait of the Mexican artist Frida Kahlo in vivid geometric blocks of colour."
   },
   {
    "file": "incoming-10.jpg",
@@ -609,7 +759,9 @@
    "description": "لقطة من مراحل رسم وتلوين جدارية البورتريه العربي على السور الخارجي للمدرسة.",
    "category": "mural",
    "w": 1600,
-   "h": 1200
+   "h": 1200,
+   "title_en": "Painting the Arab portrait mural",
+   "description_en": "A stage in drawing and colouring the Arab portrait mural on the school's outer wall."
   },
   {
    "file": "incoming-11.jpg",
@@ -617,7 +769,9 @@
    "description": "إعادة تقديم للوحة الموناليزا لليوناردو دافنشي داخل شبكة هندسية مستوحاة من أعمال موندريان.",
    "category": "mural",
    "w": 1600,
-   "h": 1200
+   "h": 1200,
+   "title_en": "'Mona Lisa' mural in Mondrian style",
+   "description_en": "A reworking of Leonardo da Vinci's Mona Lisa inside a geometric grid inspired by Mondrian's work."
   },
   {
    "file": "incoming-12.jpg",
@@ -625,7 +779,9 @@
    "description": "بورتريه جداري للفنان الإسباني بابلو بيكاسو بأسلوب البوب آرت والألوان الهندسية الجريئة.",
    "category": "mural",
    "w": 1600,
-   "h": 1200
+   "h": 1200,
+   "title_en": "Mural of Pablo Picasso",
+   "description_en": "A wall portrait of the Spanish artist Pablo Picasso in pop-art style with bold geometric colour."
   },
   {
    "file": "incoming-13.jpg",
@@ -633,7 +789,9 @@
    "description": "صورة توثّق حجم الجدارية وتفاصيلها اللونية على أسوار مدارس المكتشف العالمية بجدة.",
    "category": "mural",
    "w": 1599,
-   "h": 1280
+   "h": 1280,
+   "title_en": "Taher Farouk beside the Frida Kahlo mural",
+   "description_en": "A photograph recording the scale of the mural and its colour detail on the walls of Al-Moktashef International Schools in Jeddah."
   },
   {
    "file": "incoming-14.jpg",
@@ -641,7 +799,9 @@
    "description": "تنفيذ شعار مدارس المكتشف العالمية بارزًا فوق خلفية هندسية بأسلوب موندريان.",
    "category": "mural",
    "w": 1280,
-   "h": 960
+   "h": 960,
+   "title_en": "Mural of the MIS school logo",
+   "description_en": "Al-Moktashef International Schools' logo in relief over a geometric background in Mondrian style."
   },
   {
    "file": "incoming-15.jpg",
@@ -649,7 +809,9 @@
    "description": "بورتريه جداري لعالم الفيزياء ألبرت أينشتاين بأسلوب البوب آرت والألوان الزاهية.",
    "category": "mural",
    "w": 1600,
-   "h": 1200
+   "h": 1200,
+   "title_en": "Mural of Albert Einstein",
+   "description_en": "A wall portrait of the physicist Albert Einstein in pop-art style with bright colours."
   },
   {
    "file": "incoming-16.jpg",
@@ -657,7 +819,9 @@
    "description": "بورتريه جداري لشخصية عربية بملامح هندسية متداخلة وألوان معاصرة.",
    "category": "mural",
    "w": 1280,
-   "h": 960
+   "h": 960,
+   "title_en": "Arab figure mural in geometric style",
+   "description_en": "A wall portrait of an Arab figure with interlocking geometric features and contemporary colour."
   },
   {
    "file": "incoming-17.jpg",
@@ -665,7 +829,9 @@
    "description": "الأستاذ طاهر فاروق خلال افتتاح المعرض الفني وتنسيق اللوحات في بهو المدرسة.",
    "category": "exhibition",
    "w": 1200,
-   "h": 1600
+   "h": 1600,
+   "title_en": "The art exhibition at Al-Moktashef International Schools",
+   "description_en": "Mr Taher Farouk during the opening of the art exhibition, arranging the panels in the school hall."
   },
   {
    "file": "incoming-18.jpg",
@@ -673,7 +839,9 @@
    "description": "لقطة مسائية توثّق العمل الميداني أثناء رسم وتلوين جدارية بيكاسو.",
    "category": "mural",
    "w": 1200,
-   "h": 1600
+   "h": 1600,
+   "title_en": "Painting the Picasso mural at night",
+   "description_en": "An evening shot recording the on-site work while painting and colouring the Picasso mural."
   },
   {
    "file": "incoming-19.jpg",
@@ -681,7 +849,9 @@
    "description": "لوحة فنية كبيرة لسمو ولي العهد الأمير محمد بن سلمان مع خريطة المملكة العربية السعودية وزخارف الخط العربي.",
    "category": "painting",
    "w": 1599,
-   "h": 1280
+   "h": 1280,
+   "title_en": "Portrait of the Crown Prince Mohammed bin Salman",
+   "description_en": "A large artwork of Crown Prince Mohammed bin Salman with a map of Saudi Arabia and Arabic calligraphy ornament."
   },
   {
    "file": "incoming-20.jpg",
@@ -689,7 +859,9 @@
    "description": "تصميم وتنفيذ مجسمات ومنصات استقبال الطلاب «Welcome Back To School» بقوارب ومنارة بحرية.",
    "category": "exhibition",
    "w": 1280,
-   "h": 960
+   "h": 960,
+   "title_en": "'Back to School' decorations with a maritime theme",
+   "description_en": "Designing and building 'Welcome Back To School' figures and reception stands with boats and a lighthouse."
   },
   {
    "file": "incoming-21.jpg",
@@ -697,7 +869,9 @@
    "description": "ركن ترحيبي منفّذ يدويًا بالخشب والألوان يضم منارات وقوارب شراعية في بهو المدرسة.",
    "category": "exhibition",
    "w": 1280,
-   "h": 960
+   "h": 960,
+   "title_en": "Maritime figures and lighthouse for the student welcome",
+   "description_en": "A handmade welcome corner in wood and colour with lighthouses and sailing boats in the school hall."
   },
   {
    "file": "incoming-22.jpg",
@@ -705,7 +879,9 @@
    "description": "رسم كرتوني ملون لشخصية سوبر جيرل منفّذ يدويًا لفعاليات الأنشطة الطلابية.",
    "category": "painting",
    "w": 960,
-   "h": 1280
+   "h": 1280,
+   "title_en": "'Supergirl' character panel",
+   "description_en": "A colourful cartoon painting of Supergirl, made by hand for student activity events."
   },
   {
    "file": "incoming-23.jpg",
@@ -713,7 +889,9 @@
    "description": "تصميم وتنفيذ ديكور استقبال الطلاب بمجسمات جيتار وميكروفون ومفاتيح بيانو في مدارس المكتشف.",
    "category": "exhibition",
    "w": 1280,
-   "h": 960
+   "h": 960,
+   "title_en": "'Welcome Back' stage with a musical theme",
+   "description_en": "Designing and building student welcome decorations with guitars, a microphone and piano keys at Al-Moktashef Schools."
   },
   {
    "file": "incoming-24.jpg",
@@ -721,7 +899,9 @@
    "description": "عمل فني لطفل زرافة كرتوني منفّذ بتدرجات ناعمة بجهاز الإيربراش.",
    "category": "painting",
    "w": 960,
-   "h": 1280
+   "h": 1280,
+   "title_en": "Cartoon giraffe painted with the airbrush",
+   "description_en": "An artwork of a cartoon giraffe made with soft airbrush gradients."
   },
   {
    "file": "incoming-25.jpg",
@@ -729,7 +909,9 @@
    "description": "تصميم وتنفيذ مجسمات وديكورات مستوحاة من «الأسد الملك» (سمبا وموفاسا) وزرافات لفعالية مدرسية.",
    "category": "exhibition",
    "w": 1280,
-   "h": 960
+   "h": 960,
+   "title_en": "Jungle decorations and 'The Lion King' characters",
+   "description_en": "Designing and building figures and decorations inspired by 'The Lion King' (Simba and Mufasa) and giraffes for a school event."
   },
   {
    "file": "incoming-26.jpg",
@@ -737,7 +919,9 @@
    "description": "لوحات فنية تجسّد بطولات رجال الدفاع المدني في الإنقاذ، محاطة بإطارات من الخط العربي.",
    "category": "painting",
    "w": 1600,
-   "h": 1200
+   "h": 1200,
+   "title_en": "Triptych of firefighters and civil defence",
+   "description_en": "Artworks depicting the courage of civil defence teams in rescue, framed with Arabic calligraphy."
   },
   {
    "file": "incoming-27.jpg",
@@ -745,7 +929,9 @@
    "description": "رسم وتلوين مجسم كرة طائرة ضخم بتدرجات الظل والنور لفعالية رياضية بالمدرسة.",
    "category": "painting",
    "w": 1200,
-   "h": 1600
+   "h": 1600,
+   "title_en": "Hand-painted volleyball figure",
+   "description_en": "Drawing and colouring a giant volleyball figure with light and shade, for a school sports event."
   },
   {
    "file": "incoming-28.jpg",
@@ -753,7 +939,9 @@
    "description": "لوحة دائرية مقسّمة لأربعة مشاهد تجسّد الشجرة عبر الفصول الأربعة بألوان الإيربراش.",
    "category": "painting",
    "w": 953,
-   "h": 1070
+   "h": 1070,
+   "title_en": "Circular panel of the four seasons",
+   "description_en": "A circular panel divided into four scenes showing a tree through the four seasons, in airbrush colour."
   },
   {
    "file": "incoming-29.jpg",
@@ -761,7 +949,9 @@
    "description": "لقطة قريبة للوحة فنية تظهر يد معلم يكتب معادلات رياضية وهندسية على خلفية داكنة.",
    "category": "painting",
    "w": 1600,
-   "h": 1200
+   "h": 1200,
+   "title_en": "Detail of the 'Teacher and Mathematics' panel",
+   "description_en": "A close-up of an artwork showing a teacher's hand writing mathematical and geometric equations against a dark background."
   },
   {
    "file": "incoming-30.jpg",
@@ -769,7 +959,9 @@
    "description": "بورتريه لرجل الدفاع المدني بألوان دافئة محاط بإطار زخرفي من الحروف العربية.",
    "category": "painting",
    "w": 1200,
-   "h": 1600
+   "h": 1600,
+   "title_en": "Civil defence officer with lettering",
+   "description_en": "A portrait of a civil defence officer in warm colours, framed with decorative Arabic letters."
   },
   {
    "file": "incoming-31.jpg",
@@ -777,7 +969,9 @@
    "description": "تنظيم وعرض مجموعة من اللوحات المربّعة المتنوعة بين الخط العربي والمعالم العالمية والفن التشكيلي.",
    "category": "exhibition",
    "w": 1200,
-   "h": 1600
+   "h": 1600,
+   "title_en": "Wall of square panels: students' work and calligraphy",
+   "description_en": "Arranging and displaying a set of varied square panels covering Arabic calligraphy, world landmarks and visual art."
   },
   {
    "file": "incoming-32.jpg",
@@ -785,7 +979,9 @@
    "description": "تصميم وتنفيذ ركن تصوير سينمائي بإطارات ذهبية وكاميرات كلاسيكية لحفل تخرج 2026.",
    "category": "exhibition",
    "w": 1600,
-   "h": 1200
+   "h": 1200,
+   "title_en": "Classic photo-booth set for the graduation ceremony",
+   "description_en": "Designing and building a cinematic photo corner with gold frames and classic cameras for the 2026 graduation."
   },
   {
    "file": "incoming-33.jpg",
@@ -793,7 +989,9 @@
    "description": "تصميم وتنفيذ واجهة سيرك مضيئة بألوان الأحمر والذهبي ضمن فعاليات حفل التخرج.",
    "category": "exhibition",
    "w": 1600,
-   "h": 1200
+   "h": 1200,
+   "title_en": "Illuminated circus tent set for the graduation",
+   "description_en": "Designing and building an illuminated circus frontage in red and gold as part of the graduation ceremony."
   },
   {
    "file": "incoming-34.jpg",
@@ -801,7 +999,9 @@
    "description": "تصميم وتنفيذ مجسم نجوم متداخلة مضيئة كمدخل احتفالي لحفل تخرج طلاب مدارس المكتشف 2026.",
    "category": "exhibition",
    "w": 1600,
-   "h": 1200
+   "h": 1200,
+   "title_en": "Gate of illuminated stars — graduation 2026",
+   "description_en": "Designing and building interlocking illuminated stars as the celebratory entrance for the Al-Moktashef Schools class of 2026 graduation."
   },
   {
    "file": "incoming-35.jpg",
@@ -809,7 +1009,9 @@
    "description": "تصميم وتنفيذ الديكور الرئيسي لمنصة «Congratulations Graduates 2026» بمدارس المكتشف العالمية.",
    "category": "exhibition",
    "w": 1280,
-   "h": 960
+   "h": 960,
+   "title_en": "Main stage for the 2026 graduation",
+   "description_en": "Designing and building the main set for the 'Congratulations Graduates 2026' stage at Al-Moktashef International Schools."
   },
   {
    "file": "incoming-36.jpg",
@@ -817,7 +1019,9 @@
    "description": "الأستاذ طاهر فاروق أمام منصة التخرج التي أشرف على تصميمها وتنفيذها لمدارس المكتشف العالمية.",
    "category": "exhibition",
    "w": 1200,
-   "h": 1600
+   "h": 1600,
+   "title_en": "Taher Farouk at the 2026 graduation",
+   "description_en": "Mr Taher Farouk in front of the graduation stage he designed and built for Al-Moktashef International Schools."
   },
   {
    "file": "incoming-37.jpg",
@@ -825,7 +1029,9 @@
    "description": "الأستاذ طاهر فاروق يخطّ لوحة بالخط العربي مستخدمًا القصبة والحبر خلال مشاركة في معرض فني.",
    "category": "calligraphy",
    "w": 1068,
-   "h": 1068
+   "h": 1068,
+   "title_en": "Writing with reed pen and ink at an art exhibition",
+   "description_en": "Mr Taher Farouk writing a calligraphy panel with a reed pen and ink during an art exhibition."
   },
   {
    "file": "exhibition-ramadan-1.jpg",
@@ -833,7 +1039,9 @@
    "description": "تصميم وتنفيذ ركن رمضاني يجمع بين الخط العربي والمجسمات التراثية وعربة العرض في بهو مدارس المكتشف العالمية.",
    "category": "exhibition",
    "w": 1024,
-   "h": 576
+   "h": 576,
+   "title_en": "Ramadan and heritage decorations at Al-Moktashef",
+   "description_en": "Designing and building a Ramadan corner that combines Arabic calligraphy, heritage figures and a display cart in the hall of Al-Moktashef International Schools."
   },
   {
    "file": "exhibition-ramadan-2.jpg",
@@ -841,7 +1049,9 @@
    "description": "عمل فني وديكور رمضاني يجسّد رقصة التنورة مع الفانوس والهلال وإضاءة زخرفية.",
    "category": "exhibition",
    "w": 1024,
-   "h": 575
+   "h": 575,
+   "title_en": "Tanoura panel and Ramadan lantern decorations",
+   "description_en": "An artwork and Ramadan decoration depicting the tanoura dance with a lantern, a crescent and decorative lighting."
   },
   {
    "file": "lecture-art-training.jpg",
@@ -849,7 +1059,9 @@
    "description": "إلقاء المحاضرات التربوية وتنفيذ الورش التدريبية لتطوير أداء معلمي التربية الفنية وفق الرؤية الحديثة لتعلم الفنون.",
    "category": "exhibition",
    "w": 770,
-   "h": 1024
+   "h": 1024,
+   "title_en": "Educational lecture and training workshop for art teachers",
+   "description_en": "Delivering educational lectures and running training workshops to develop art teachers' practice according to the modern vision for art learning."
   },
   {
    "file": "lecture-slides-mis.jpg",
@@ -857,7 +1069,9 @@
    "description": "عرض تقديمي ضمن الورش التدريبية التخصصية بإشراف الأستاذ طاهر فاروق بمدارس المكتشف العالمية.",
    "category": "exhibition",
    "w": 771,
-   "h": 1024
+   "h": 1024,
+   "title_en": "Workshop: strategies for building skills",
+   "description_en": "A presentation within the specialist training workshops led by Mr Taher Farouk at Al-Moktashef International Schools."
   },
   {
    "file": "exhibition-national-day.jpg",
@@ -865,7 +1079,9 @@
    "description": "تصميم وتنفيذ مجسم مضيء لخريطة المملكة العربية السعودية لاحتفالات اليوم الوطني بمدارس المكتشف العالمية.",
    "category": "exhibition",
    "w": 768,
-   "h": 1024
+   "h": 1024,
+   "title_en": "Saudi National Day decorations — our pride in our nature",
+   "description_en": "Designing and building an illuminated map of Saudi Arabia for National Day celebrations at Al-Moktashef International Schools."
   },
   {
    "file": "calligraphy-mis-live.jpg",
@@ -873,7 +1089,9 @@
    "description": "الأستاذ طاهر فاروق يخطّ نماذج فنية بالخط العربي خلال فعالية «معلمي التربية الفنية» بمدارس المكتشف العالمية.",
    "category": "calligraphy",
    "w": 1024,
-   "h": 768
+   "h": 768,
+   "title_en": "Live Arabic calligraphy at an Al-Moktashef event",
+   "description_en": "Mr Taher Farouk writing calligraphy pieces during the art teachers' event at Al-Moktashef International Schools."
   },
   {
    "file": "exhibition-artist-gallery.jpg",
@@ -881,7 +1099,9 @@
    "description": "الأستاذ طاهر فاروق أمام مجموعة من اللوحات التشكيلية المشاركة في المعرض الفني.",
    "category": "exhibition",
    "w": 412,
-   "h": 412
+   "h": 412,
+   "title_en": "Attending and taking part in an art exhibition",
+   "description_en": "Mr Taher Farouk in front of a group of paintings shown in the exhibition."
   },
   {
    "file": "award-exhibition-cert.jpg",
@@ -889,7 +1109,9 @@
    "description": "تكريم الأستاذ طاهر فاروق بشهادة شكر وتقدير خلال مشاركته في المعرض الفني.",
    "category": "award",
    "w": 1024,
-   "h": 682
+   "h": 682,
+   "title_en": "Receiving a certificate of appreciation at an art exhibition",
+   "description_en": "Mr Taher Farouk honoured with a certificate of thanks and appreciation for taking part in the art exhibition."
   },
   {
    "file": "award-plaque-4.jpg",
@@ -897,7 +1119,9 @@
    "description": "درع شكر وتقدير لجهود الأستاذ طاهر فاروق في الأنشطة والتربية الفنية.",
    "category": "award",
    "w": 412,
-   "h": 412
+   "h": 412,
+   "title_en": "Receiving an educational award shield",
+   "description_en": "A shield of thanks and appreciation for Mr Taher Farouk's work in activities and art education."
   },
   {
    "file": "award-cert-2.jpg",
@@ -905,7 +1129,9 @@
    "description": "تسلّم شهادة تقدير في فعالية تربوية وتعليمية.",
    "category": "award",
    "w": 366,
-   "h": 412
+   "h": 412,
+   "title_en": "Honoured with a certificate of appreciation",
+   "description_en": "Receiving a certificate of appreciation at an educational event."
   },
   {
    "file": "express-yourself-wall.jpg",
@@ -913,7 +1139,9 @@
    "description": "من أعمال الطلاب بإشراف الأستاذ طاهر فاروق. أربع مجموعات معلّقة على الواجهة الزجاجية: مربعات صغيرة بوجوه تعبيرية ملونة، وبورتريهات لفتيات بأسلوب التصميم المسطح بألوان جريئة، وأقنعة أفريقية بزخارف متكررة، ولوحات هندسية بأسلوب موندريان.",
    "category": "exhibition",
    "w": 1600,
-   "h": 1200
+   "h": 1200,
+   "title_en": "Glass frontage with students' work: 'Express Yourself', 'Girls in Colors' and 'African Masks'",
+   "description_en": "Students' work under Mr Taher Farouk's supervision. Four groups on the glass frontage: small squares with colourful expressive faces, flat-design portraits of girls in bold colour, African masks with repeating ornament, and geometric panels in Mondrian style."
   },
   {
    "file": "we-did-it-portraits.jpg",
@@ -921,7 +1149,9 @@
    "description": "من أعمال الطلاب بإشراف الأستاذ طاهر فاروق. ثمانية عشر بورتريهًا يظهر في كل منها نصف الوجه كصورة فوتوغرافية ونصفه الآخر رسمًا بالقلم الرصاص، لإظهار تطور مهارة الرسم الواقعي. العبارة المكتوبة تحتها: «Portraits we never thought we could draw, but look at us now!».",
    "category": "exhibition",
    "w": 1200,
-   "h": 1600
+   "h": 1600,
+   "title_en": "'We Did It': half-photo, half-drawing portraits",
+   "description_en": "Students' work under Mr Taher Farouk's supervision. Eighteen portraits, each showing half the face as a photograph and half as a pencil drawing, to show progress in realistic drawing. The caption below reads: 'Portraits we never thought we could draw, but look at us now!'"
   },
   {
    "file": "shape-friends-corner.jpg",
@@ -929,7 +1159,9 @@
    "description": "من أعمال الطلاب بإشراف الأستاذ طاهر فاروق. أشكال هندسية بعيون مجسمة (مثلثات ومربعات) على خلفية زرقاء مرسومة، بجوار جدار الوجوه التعبيرية وبورتريهات «Girls in Colors» والأقنعة الأفريقية.",
    "category": "exhibition",
    "w": 960,
-   "h": 1280
+   "h": 1280,
+   "title_en": "The 'Shape Friends' corner and expressive faces",
+   "description_en": "Students' work under Mr Taher Farouk's supervision. Geometric shapes with cut-out eyes (triangles and squares) on a painted blue background, next to the wall of expressive faces, the 'Girls in Colors' portraits and the African masks."
   },
   {
    "file": "stories-in-faces-window.jpg",
@@ -937,7 +1169,9 @@
    "description": "من أعمال الطلاب بإشراف الأستاذ طاهر فاروق. أربع لوحات سوداء تضم تسع طبعات لكل منها: وجوه بخطوط بيضاء على ألوان متدرجة، بأسلوب يذكّر بالتكعيبية. يظهر بجانبها جدار الوجوه التعبيرية «Express Yourself».",
    "category": "exhibition",
    "w": 960,
-   "h": 1280
+   "h": 1280,
+   "title_en": "'Stories in Faces': printed faces",
+   "description_en": "Students' work under Mr Taher Farouk's supervision. Four black panels, each with nine prints: faces in white lines over graduated colour, in a style reminiscent of Cubism. The 'Express Yourself' wall of faces appears alongside."
   },
   {
    "file": "african-hair-cutouts.jpg",
@@ -945,7 +1179,9 @@
    "description": "من أعمال الطلاب بإشراف الأستاذ طاهر فاروق. ثلاث شخصيات مقصوصة من الكرتون بشعر مزخرف بدوائر وأنماط ملونة، بجانب أقنعة أفريقية على مجسمات، ورسم لحمار وحشي بألوان زاهية، ولوحات أطفال متنوعة.",
    "category": "exhibition",
    "w": 1252,
-   "h": 1600
+   "h": 1600,
+   "title_en": "Cartoon figures with patterned hair, masks and a zebra",
+   "description_en": "Students' work under Mr Taher Farouk's supervision. Three cardboard cut-out figures with hair patterned in circles and coloured motifs, beside African masks on stands, a brightly coloured zebra drawing and assorted children's panels."
   },
   {
    "file": "monoprint-faces-1.jpg",
@@ -953,7 +1189,9 @@
    "description": "من أعمال الطلاب بإشراف الأستاذ طاهر فاروق. تسع طبعات لوجوه بخطوط بيضاء متقطعة على ألوان مفروكة بالأحمر والأصفر والأزرق، على لوح أسود. تتكرر فيها ملامح مبسطة كالأنف المثلث والعيون اللوزية.",
    "category": "exhibition",
    "w": 899,
-   "h": 1599
+   "h": 1599,
+   "title_en": "Panel of printed faces (1)",
+   "description_en": "Students' work under Mr Taher Farouk's supervision. Nine prints of faces in broken white lines over smeared red, yellow and blue, on a black board, with simplified features such as triangular noses and almond eyes."
   },
   {
    "file": "monoprint-faces-2.jpg",
@@ -961,7 +1199,9 @@
    "description": "من أعمال الطلاب بإشراف الأستاذ طاهر فاروق. تسع طبعات بوجوه متداخلة ومتكررة بخطوط بيضاء، بدرجات الأحمر والبرتقالي والأزرق، وتتنوع بين وجه كامل ووجوه صغيرة متراكمة.",
    "category": "exhibition",
    "w": 899,
-   "h": 1599
+   "h": 1599,
+   "title_en": "Panel of printed faces (2)",
+   "description_en": "Students' work under Mr Taher Farouk's supervision. Nine prints with overlapping, repeated faces in white lines over red, orange and blue, ranging from a single full face to small stacked ones."
   },
   {
    "file": "monoprint-faces-3.jpg",
@@ -969,7 +1209,9 @@
    "description": "من أعمال الطلاب بإشراف الأستاذ طاهر فاروق. تسع طبعات بتكوينات هندسية للوجه بألوان الزيتي والبرتقالي والأحمر والأزرق، مع تجريد أكبر في بعض الأعمال.",
    "category": "exhibition",
    "w": 899,
-   "h": 1599
+   "h": 1599,
+   "title_en": "Panel of printed faces (3)",
+   "description_en": "Students' work under Mr Taher Farouk's supervision. Nine prints with geometric face forms in olive, orange, red and blue, with greater abstraction in some of the works."
   },
   {
    "file": "back-to-school-castle.jpg",
@@ -977,7 +1219,9 @@
    "description": "من أعمال الطلاب بإشراف الأستاذ طاهر فاروق. مجسم قلعة بأبراج بلون تركوازي وبنفسجي وواجهة وردية، عليها ميكي وميني ودونالد وبلوتو، ومكعبان يحملان الرقمين 1 و2، ولوحة «First Day» عند المدخل. استُخدمت فيه ألوان بتدرج هوائي ناعم.",
    "category": "exhibition",
    "w": 829,
-   "h": 629
+   "h": 629,
+   "title_en": "The 'Back to School' castle for welcoming students",
+   "description_en": "Students' work under Mr Taher Farouk's supervision. A castle with turquoise and purple towers and a pink frontage, carrying Mickey, Minnie, Donald and Pluto, two cubes numbered 1 and 2, and a 'First Day' sign at the entrance. Painted with soft atmospheric gradients."
   },
   {
    "file": "pattern-cubes.jpg",
@@ -985,7 +1229,9 @@
    "description": "من أعمال الطلاب بإشراف الأستاذ طاهر فاروق. ألواح مربعة مرتبة كمجسم يقف بنفسه، في كل مربع نمط مختلف بخطوط متعرجة ومموجة وأقواس بألوان قوية بالقلم والحبر.",
    "category": "exhibition",
    "w": 1600,
-   "h": 1200
+   "h": 1200,
+   "title_en": "Cubes and panels with colourful line patterns",
+   "description_en": "Students' work under Mr Taher Farouk's supervision. Square boards arranged as a free-standing block, each square a different pattern of zigzag, wave and arc lines in strong pen-and-ink colour."
   },
   {
    "file": "mis-courtyard-mural.jpg",
@@ -993,7 +1239,9 @@
    "description": "جدارية بالخط العربي على أرضية زرقاء داكنة، حروف بيضاء ورمادية متراكبة تتدرج إلى الظل في أقصى اليسار، وشعار MIS مكتوب بحروف عربية متداخلة. الكلمات غير مقروءة لأنها استخدمت كنقش زخرفي.",
    "category": "mural",
    "w": 1600,
-   "h": 1200
+   "h": 1200,
+   "title_en": "School courtyard mural with Arabic calligraphy and the MIS logo",
+   "description_en": "A calligraphy mural on a dark blue ground: white and grey overlapping letters fading into shadow at the far left, with the MIS logo written in interlocking Arabic letters. The words are not readable because they were used as ornament."
   },
   {
    "file": "kandinsky-circles.jpg",
@@ -1001,7 +1249,9 @@
    "description": "من أعمال الطلاب بإشراف الأستاذ طاهر فاروق. تسع وأربعون لوحة مربعة بدوائر متحدة المركز، لكل طالب لونه وتدرجه، رُتبت في شبكة واحدة تحت عنوان «Kandinsky Circles»، وبجانبها بطاقة تعريفية بالفنان فاسيلي كاندينسكي ومجسم مكوّن من قصاصات الورق الملونة.",
    "category": "exhibition",
    "w": 1512,
-   "h": 1583
+   "h": 1583,
+   "title_en": "'Kandinsky Circles': concentric circles in the manner of Kandinsky",
+   "description_en": "Students' work under Mr Taher Farouk's supervision. Forty-nine square panels of concentric circles, each student with their own colour and gradation, arranged in one grid under the title 'Kandinsky Circles', with an information card about the artist Wassily Kandinsky and a figure made of coloured paper cut-outs beside it."
   },
   {
    "file": "student-acrylic-wall.jpg",
@@ -1009,7 +1259,9 @@
    "description": "من أعمال الطلاب بإشراف الأستاذ طاهر فاروق. أكثر من عشرين لوحة أكريليك صغيرة ومتوسطة الحجم، تتناول البطيخ والكرز والزهور والقمر والمناظر الطبيعية، تتوسطها لوحة منظر طبيعي بأشجار السرو وشمس دوامية بأسلوب فان غوخ.",
    "category": "painting",
    "w": 1200,
-   "h": 1600
+   "h": 1600,
+   "title_en": "Wall of students' acrylic paintings",
+   "description_en": "Students' work under Mr Taher Farouk's supervision. More than twenty small and medium acrylic panels covering watermelons, cherries, flowers, the moon and landscapes, with a landscape of cypress trees and a swirling sun in the style of Van Gogh at the centre."
   },
   {
    "file": "still-life-wall.jpg",
@@ -1017,7 +1269,9 @@
    "description": "من أعمال الطلاب بإشراف الأستاذ طاهر فاروق. جدار من لوحات الطبيعة الصامتة: أوانٍ وزجاجات وفواكه وأزهار بتدرجات لونية متنوعة، إلى جانب لوحات لمبانٍ تراثية من جدة. عُرضت ضمن معرض الطلاب بالمدرسة.",
    "category": "painting",
    "w": 1200,
-   "h": 1600
+   "h": 1600,
+   "title_en": "Wall of still lifes in oil and acrylic",
+   "description_en": "Students' work under Mr Taher Farouk's supervision. A wall of still-life paintings: vessels, bottles, fruit and flowers in varied colour, alongside paintings of heritage buildings in Jeddah. Shown in the school's student exhibition."
   }
  ]
 }

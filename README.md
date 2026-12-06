@@ -8,6 +8,13 @@ Upload the whole folder as-is to GitHub Pages, Cloudflare Pages or Netlify (drag
    `w`/`h` (image pixel size) are optional but prevent layout shifts. `date` is optional.
 3. Re-upload. Categories are listed in `categories` (add a new one there if needed).
 
+## Languages (Arabic / English)
+Arabic is the default (`<html lang="ar" dir="rtl">`). The button in the header switches the whole page to English and back; the choice is remembered in the browser, and `?lang=en` opens the English version directly, e.g. `https://baraataher-cyber.github.io/Taher_/?lang=en`.
+
+- Page text: the English strings live in `js/i18n.js`, keyed by the Arabic text in `index.html`. Add a key there for every new line of Arabic text, otherwise that line stays Arabic in English mode.
+- Gallery: each item in `data/gallery.json` has `title_en` and `description_en`, and each category has `label_en`.
+- CV: `assets/Taher-Farouk-CV.pdf` is the Arabic CV and `assets/Taher-Farouk-CV-EN.pdf` the English one. The CV links in the header and the hero follow the visitor's language; each file also has its own direct link.
+
 ## Deploy
 - GitHub Pages: new repo → upload files → Settings → Pages → Deploy from branch `main` / root.
 - Netlify: app.netlify.com/drop → drag the folder.
